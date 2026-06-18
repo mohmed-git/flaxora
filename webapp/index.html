@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <!-- SEO -->
+  <title>Flixora — مراجعات سينمائية صادقة بالعربي | أفلام ومسلسلات وأنمي</title>
+  <meta name="description" content="مدونة Flixora — مراجعات نقدية مستقلة لأهم الأفلام والمسلسلات والأنمي بلغة عربية واضحة وعميقة. نحن لا نبث، نراجع فقط.">
+  <meta name="keywords" content="مراجعات أفلام, مراجعات مسلسلات, مراجعات أنمي, نقد سينمائي, Flixora">
+  <link rel="canonical" href="https://flixora.online/">
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Flixora — مراجعات سينمائية صادقة بالعربي">
+  <meta property="og:description" content="مراجعات نقدية مستقلة لأهم الأفلام والمسلسلات والأنمي بلغة عربية واضحة.">
+  <meta property="og:url" content="https://flixora.online/">
+  <meta property="og:locale" content="ar_SA">
+  <meta property="og:site_name" content="Flixora">
+
+  <!-- Schema.org -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "WebSite",
+    "name": "Flixora",
+    "url": "https://flixora.online/",
+    "description": "مدونة مراجعات سينمائية عربية مستقلة",
+    "inLanguage": "ar",
+    "publisher": {
+      "@type": "Organization",
+      "name": "Flixora",
+      "url": "https://flixora.online"
+    }
+  }
+  </script>
+
+  <!-- Favicon -->
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E%F0%9F%8E%AC%3C/text%3E%3C/svg%3E">
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;700;900&family=Tajawal:wght@400;500;700&display=swap" rel="stylesheet">
+
+  <!-- CSS -->
+  <link rel="stylesheet" href="/css/main.css">
+  <link rel="stylesheet" href="/css/components.css">
+</head>
+<body>
+
+<!-- HEADER -->
+<header class="site-header">
+  <div class="container">
+    <a href="/" class="logo" aria-label="Flixora الصفحة الرئيسية">
+      🎬 <span>Flixora</span>
+    </a>
+    <nav class="main-nav" id="main-nav" aria-label="القائمة الرئيسية">
+      <a href="/">الرئيسية</a>
+      <a href="#movies">أفلام</a>
+      <a href="#series">مسلسلات</a>
+      <a href="#anime">أنمي</a>
+      <a href="/about.html">عن المدونة</a>
+      <a href="/contact.html">تواصل</a>
+    </nav>
+    <button class="menu-toggle" aria-label="فتح القائمة" aria-expanded="false" aria-controls="main-nav">☰</button>
+  </div>
+</header>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="container">
+    <div class="hero-badge">مدونة مراجعات مستقلة</div>
+    <h1>مراجعات سينمائية صادقة<br><span class="gold">بالعربي</span></h1>
+    <p class="hero-sub">نراجع الأفلام والمسلسلات والأنمي بعيون ناقدة وقلوب محبة — نقول الحقيقة، حتى لو كانت غير مريحة</p>
+    <div class="hero-stats">
+      <div class="stat"><span class="stat-num">20</span><span class="stat-label">مراجعة</span></div>
+      <div class="stat"><span class="stat-num">3</span><span class="stat-label">أقسام</span></div>
+      <div class="stat"><span class="stat-num">100%</span><span class="stat-label">عربي</span></div>
+    </div>
+  </div>
+  <div class="film-strip" aria-hidden="true"></div>
+</section>
+
+<!-- أحدث المراجعات -->
+<section class="section" id="latest">
+  <div class="container">
+    <h2 class="section-title">أحدث المراجعات</h2>
+    <div class="reviews-grid" id="latest-grid">
+      <p class="text-muted">جاري تحميل المراجعات...</p>
+    </div>
+  </div>
+</section>
+
+<!-- قسم الأفلام -->
+<section class="section section-alt" id="movies">
+  <div class="container">
+    <div class="section-header">
+      <h2 class="section-title">🎬 أفلام</h2>
+      <span class="section-count">7 مراجعات</span>
+    </div>
+    <div class="reviews-grid" id="movies-grid"></div>
+  </div>
+</section>
+
+<!-- قسم المسلسلات -->
+<section class="section" id="series">
+  <div class="container">
+    <div class="section-header">
+      <h2 class="section-title">📺 مسلسلات</h2>
+      <span class="section-count">6 مراجعات</span>
+    </div>
+    <div class="reviews-grid" id="series-grid"></div>
+  </div>
+</section>
+
+<!-- قسم الأنمي -->
+<section class="section section-alt" id="anime">
+  <div class="container">
+    <div class="section-header">
+      <h2 class="section-title">⚔️ أنمي</h2>
+      <span class="section-count">7 مراجعات</span>
+    </div>
+    <div class="reviews-grid" id="anime-grid"></div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-brand">
+      <span class="logo">🎬 <span>Flixora</span></span>
+      <p>مدونة مراجعات مستقلة — نحن لا نبث محتوى، نراجع فقط. هدفنا تقديم نقد عربي حقيقي بلغة قريبة من القارئ.</p>
+    </div>
+    <nav class="footer-links" aria-label="روابط الفوتر">
+      <a href="/about.html">عن المدونة</a>
+      <a href="/contact.html">تواصل معنا</a>
+      <a href="/#movies">أفلام</a>
+      <a href="/#series">مسلسلات</a>
+      <a href="/#anime">أنمي</a>
+    </nav>
+  </div>
+  <p class="footer-copy">© <span id="current-year">2025</span> Flixora — جميع الحقوق محفوظة</p>
+</footer>
+
+<script src="/js/main.js"></script>
+<script src="/js/reviews.js"></script>
+</body>
+</html>
